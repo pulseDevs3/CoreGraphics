@@ -1,9 +1,11 @@
 ---
-"Infrastructure Design": "infrastructure"
+"Infrastructure Design Using Puppet Modules": "infrastructure"
 "Windows": "windows"
-"Architect": "architect"
+"Puppet Architect": "architect"
+"Virtual Puppet Architect": "architect"
 "Intro to Puppet": "puppetfactory"
 "Managing Puppet Code": "puppetfactory"
 "Writing your first module": "puppetfactory"
 "Appropriate Module Design": "puppetfactory"
 "Fundamentals": "puppetfactory"
+"Practitioner": "practitioner"
