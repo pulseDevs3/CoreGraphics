@@ -13,6 +13,15 @@
     }
   ],
   "provisioners": [
+    { 
+      "type":"shell",
+      "inline": ["mkdir /home/training/courseware"]
+    },
+    {
+      "type":"file",
+      "source": "courseware-virtual/writing_your_first_module",
+      "destination":"/home/training/courseware"
+    },
     {
       "environment_vars": [
         "PE_STATUS={{user `pe_status`}}",
