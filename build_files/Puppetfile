@@ -16,45 +16,30 @@ moduledir './modules/'
 #   mod 'bootstrap', 
 #     :git => 'https://github.com/puppetlabs/pltraining-bootstrap'
 #     :ref => 'ref-goes-here'
-branch = ENV['STABLE_MODULES'] =~ /^(true|yes|y|Y)/ ? 'release' : 'master'
-  
 
 mod 'bootstrap',
-  :git => 'https://github.com/puppetlabs/pltraining-bootstrap',
-  :ref => ENV['BOOTSTRAP_BRANCH'] || branch
+  :git => 'https://github.com/puppetlabs/pltraining-bootstrap'
 
 mod 'learning',
-  :git => 'https://github.com/puppetlabs/pltraining-learning',
-  :ref => ENV['LEARNING_BRANCH'] || branch
+  :git => 'https://github.com/puppetlabs/pltraining-learning'
 
 mod 'localrepo',
-  :git => 'https://github.com/puppetlabs/pltraining-localrepo',
-  :ref => ENV['LOCALREPO_BRANCH'] || branch
+  :git => 'https://github.com/puppetlabs/pltraining-localrepo'
 
 mod 'dockeragent',
-  :git => 'https://github.com/puppetlabs/pltraining-dockeragent',
-  :ref => ENV['DOCKERAGENT_BRANCH'] || branch
+  :git => 'https://github.com/puppetlabs/pltraining-dockeragent'
 
-if branch == 'release'
-  mod 'pltraining/classroom'
-  mod 'pltraining/rbac', '0.0.4'
-  mod 'pltraining/dirtree'
-  mod 'pltraining/userprefs'
-else
-  mod 'classroom', 
-    :git => 'https://github.com/puppetlabs/pltraining-classroom',
-    :ref => ENV['CLASSROOM_BRANCH'] || 'master'
-  mod 'rbac', 
-    :git => 'https://github.com/puppetlabs/pltraining-rbac',
-    :ref => ENV['RBAC_BRANCH'] || 'master'
-  mod 'dirtree', 
-    :git => 'https://github.com/puppetlabs/pltraining-dirtree',
-    :ref => ENV['DIRTREE_BRANCH'] || 'master'
-  mod 'userprefs', 
-    :git => 'https://github.com/puppetlabs/pltraining-userprefs',
-    :ref => ENV['USERPREFS_BRANCH'] || 'master'
-end
+mod 'pltraining/classroom',
+  :git => 'https://github.com/puppetlabs/pltraining-classroom'
 
+mod 'rbac', 
+  :git => 'https://github.com/puppetlabs/pltraining-rbac'
+
+mod 'dirtree', 
+  :git => 'https://github.com/puppetlabs/pltraining-dirtree'
+
+mod 'userprefs', 
+  :git => 'https://github.com/puppetlabs/pltraining-userprefs'
 
 mod 'puppetlabs/concat', '1.2.4'
 #mod 'concat', 
